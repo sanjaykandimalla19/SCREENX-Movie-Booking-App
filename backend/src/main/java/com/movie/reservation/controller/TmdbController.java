@@ -1,16 +1,11 @@
+```java
 package com.movie.reservation.controller;
 
 import java.time.LocalDateTime;
 import java.util.Map;
 
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.web.bind.annotation.CrossOrigin;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import com.movie.reservation.model.Movie;
 import com.movie.reservation.model.Seat;
@@ -20,7 +15,10 @@ import com.movie.reservation.service.TmdbService;
 
 @RestController
 @RequestMapping("/api/tmdb")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://screenx-movie-booking-ermqt5kiu-sanjaykandimalla19.vercel.app"
+})
 public class TmdbController {
 
     private final TmdbService tmdbService;
@@ -112,3 +110,4 @@ public class TmdbController {
         return movie;
     }
 }
+```
