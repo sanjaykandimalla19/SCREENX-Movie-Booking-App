@@ -1,4 +1,3 @@
-java
 package com.movie.reservation.controller;
 
 import java.time.LocalDateTime;
