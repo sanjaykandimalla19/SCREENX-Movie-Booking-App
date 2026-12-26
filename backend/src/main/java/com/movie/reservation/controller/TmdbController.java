@@ -16,6 +16,7 @@ import com.movie.reservation.service.TmdbService;
 @RequestMapping("/api/tmdb")
 @CrossOrigin(originPatterns = {
     "http://localhost:5173",
+    "https://screenx-movie-booking-app.vercel.app",
     "https://screenx-movie-booking-*-sanjaykandimalla19.vercel.app"
 })
 public class TmdbController {
@@ -109,4 +110,3 @@ public class TmdbController {
         return movie;
     }
 }
-
