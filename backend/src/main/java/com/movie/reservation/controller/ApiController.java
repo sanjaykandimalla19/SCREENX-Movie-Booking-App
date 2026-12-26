@@ -1,4 +1,3 @@
-```java
 package com.movie.reservation.controller;
 
 import com.movie.reservation.model.*;
@@ -146,4 +145,3 @@ public class ApiController {
                 .body(Map.of("error", ex.getMessage()));
     }
 }
-```
