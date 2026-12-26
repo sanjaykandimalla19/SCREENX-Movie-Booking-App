@@ -11,9 +11,10 @@ import java.util.*;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(origins = {
+@CrossOrigin(originPatterns = {
     "http://localhost:5173",
-    "https://screenx-movie-booking-ermqt5kiu-sanjaykandimalla19.vercel.app"
+    "https://screenx-movie-booking-app.vercel.app",
+    "https://screenx-movie-booking-*-sanjaykandimalla19.vercel.app"
 })
 public class ApiController {
 
