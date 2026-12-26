@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 
-const API = 'http://localhost:8080/api';
+const API = 'https://screenx-movie-booking-app.onrender.com/api';
 const IMG = 'https://image.tmdb.org/t/p/w500';
 
 export default function App() {
