@@ -1,3 +1,4 @@
+```java
 package com.movie.reservation.controller;
 
 import java.time.LocalDateTime;
@@ -14,9 +15,9 @@ import com.movie.reservation.service.TmdbService;
 
 @RestController
 @RequestMapping("/api/tmdb")
-@CrossOrigin(origins = {
+@CrossOrigin(originPatterns = {
     "http://localhost:5173",
-    "https://screenx-movie-booking-ermqt5kiu-sanjaykandimalla19.vercel.app"
+    "https://screenx-movie-booking-*-sanjaykandimalla19.vercel.app"
 })
 public class TmdbController {
 
@@ -109,3 +110,4 @@ public class TmdbController {
         return movie;
     }
 }
+```
