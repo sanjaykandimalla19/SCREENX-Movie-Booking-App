@@ -1,4 +1,4 @@
-```java
+java
 package com.movie.reservation.controller;
 
 import java.time.LocalDateTime;
@@ -110,4 +110,4 @@ public class TmdbController {
         return movie;
     }
 }
-```
+
