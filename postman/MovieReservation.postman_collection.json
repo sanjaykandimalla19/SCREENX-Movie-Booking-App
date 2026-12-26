@@ -1,0 +1,82 @@
+{
+  "info": {
+    "name": "CineReserve Movie Reservation API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List movies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:8080/api/movies"
+      }
+    },
+    {
+      "name": "Get movie seats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:8080/api/movies/1/seats"
+      }
+    },
+    {
+      "name": "Create booking (new unique idempotency key)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "replace-with-a-new-uuid-for-each-booking"
+          }
+        ],
+        "url": "http://localhost:8080/api/bookings",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"movieId\": 1,\n  \"userName\": \"Sanjay\",\n  \"seats\": [\n    \"A1\",\n    \"A2\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Get booking by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:8080/api/bookings/1"
+      }
+    },
+    {
+      "name": "Cancel booking",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": "http://localhost:8080/api/bookings/1/cancel"
+      }
+    },
+    {
+      "name": "Booking history by user ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:8080/api/users/1/bookings"
+      }
+    },
+    {
+      "name": "Booking history by customer name",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:8080/api/users/by-name/Sanjay/bookings"
+      }
+    }
+  ]
+}
